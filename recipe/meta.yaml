@@ -1,5 +1,5 @@
 {% set name = "mplsoccer" %}
-{% set version = "1.8.1" %}
+{% set version = "1.8.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mplsoccer-{{ version }}.tar.gz
-  sha256: 77d504d38e19ef310f4a22c95a78572db1e6f1a8f721c7d5535e3623ddada2e8
+  sha256: 4b7141de7bda1e1a7d60310c5d9d232f63f15611233f54b7b1447b805c77e72b
 
 build:
   noarch: python
